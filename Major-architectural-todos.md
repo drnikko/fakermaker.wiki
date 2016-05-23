@@ -3,8 +3,7 @@ Unlike Drupal 7 each field only has it's own individual instance configuration. 
 
 Given that during proof of concept we will only be addressing the default field types we have the ability to set up default settings.
 
-`https://www.dropbox.com/s/jg4yswujyovvtqv/Screenshot%202016-05-23%2009.41.33.png?dl=0`
-![Default Field Types](https://www.dropbox.com/s/jg4yswujyovvtqv/Screenshot%202016-05-23%2009.41.33.png?dl=0)
+![Default Field Types](https://github.com/drnikki/fakermaker/wiki/images/field_types.png)
 
 TODO: we will need to create an API for other field type modules that will allow the maintainer the ability to add default settings if she chooses.
 

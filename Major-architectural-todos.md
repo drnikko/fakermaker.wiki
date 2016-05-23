@@ -2,6 +2,7 @@
 Unlike Drupal 7 each field only has it's own individual instance configuration. There is no longer a config for the field globally when reusing existing fields. This means that we only need to account for the individual instance which will save on complexity.
 
 Given that during proof of concept we will only be addressing the default field types (see image below) we have the ability to set up default settings.
+
 ![Default Field Types](https://github.com/drnikki/fakermaker/wiki/images/field_types.png)
 
 We can make choices based on the default Faker Provider types: address, barcode, base, biased, color, company, datetime, file, image, internet, lorem, misc, payment, person, phonenumber, text, useragent and uuid. Each/many of these will map to an existing field type to give us a starting point for the list of options (either token or select list).
